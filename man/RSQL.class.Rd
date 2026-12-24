@@ -93,7 +93,6 @@ ken4rab
 \item \href{#method-RSQL-connect}{\code{RSQL.class$connect()}}
 \item \href{#method-RSQL-setupResultClassFromDriver}{\code{RSQL.class$setupResultClassFromDriver()}}
 \item \href{#method-RSQL-setupRegexp}{\code{RSQL.class$setupRegexp()}}
-\item \href{#method-RSQL-finalize}{\code{RSQL.class$finalize()}}
 \item \href{#method-RSQL-checkEntitiesNames}{\code{RSQL.class$checkEntitiesNames()}}
 \item \href{#method-RSQL-gen_select}{\code{RSQL.class$gen_select()}}
 \item \href{#method-RSQL-gen_insert}{\code{RSQL.class$gen_insert()}}
@@ -208,14 +207,6 @@ initialize regexp for scraping entities
 \subsection{Returns}{
 regexp for scraping select expressions
 }
-}
-\if{html}{\out{<hr>}}
-\if{html}{\out{<a id="method-RSQL-finalize"></a>}}
-\if{latex}{\out{\hypertarget{method-RSQL-finalize}{}}}
-\subsection{Method \code{finalize()}}{
-Class destructor
-\subsection{Usage}{
-\if{html}{\out{<div class="r">}}\preformatted{RSQL.class$finalize()}\if{html}{\out{</div>}}
 }
 
 }
