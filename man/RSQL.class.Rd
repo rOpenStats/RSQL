@@ -209,7 +209,6 @@ regexp for scraping select expressions
 }
 }
 
-}
 \if{html}{\out{<hr>}}
 \if{html}{\out{<a id="method-RSQL-checkEntitiesNames"></a>}}
 \if{latex}{\out{\hypertarget{method-RSQL-checkEntitiesNames}{}}}
