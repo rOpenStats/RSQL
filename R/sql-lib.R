@@ -203,12 +203,6 @@ RSQL.class <- R6::R6Class("RSQL", public = list(
     self$entity.select.regexp
   },
   #' @description
-  #' Class destructor
-  finalize = function() {
-    message("Finalizing object and disconnecting")
-    self$disconnect()
-  },
-  #' @description
   #' Checks if an entity exists
   #' @param entities entities to check
   #' @param entity.type entity type to check against
@@ -473,7 +467,10 @@ RSQL.class <- R6::R6Class("RSQL", public = list(
       self$results.class <- NULL
     }
   }
-))
+), private = list(finalize = function() {
+  message("Finalizing object and disconnecting")
+  self$disconnect()
+}))
 
 #' Produces a RSQL object
 #'
